@@ -1,0 +1,2860 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ujian Bahasa Inggris Kelas XII</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    .font-serif { font-family: 'Crimson Pro', Georgia, serif; }
+    .font-sans { font-family: 'Inter', system-ui, sans-serif; }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+    }
+    
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    .animate-fade { animation: fadeIn 0.6s ease-out forwards; }
+    .animate-slide { animation: slideIn 0.5s ease-out forwards; }
+    .animate-pulse-slow { animation: pulse 2s ease-in-out infinite; }
+    
+    .animated-bg {
+      background: linear-gradient(-45deg, #1e3a8a, #3b82f6, #8b5cf6, #ec4899, #f59e0b);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+    }
+    
+    .option-btn {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .option-btn:hover:not(.selected):not(.correct):not(.incorrect) {
+      transform: translateX(8px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    .progress-bar {
+      transition: width 0.5s ease-out;
+    }
+    
+    .certificate {
+      background: linear-gradient(135deg, #fffef0 0%, #fff8dc 50%, #fffef0 100%);
+      border: 4px double #c9a227;
+      position: relative;
+    }
+    
+    .certificate::before {
+      content: '';
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      border: 2px solid #d4af37;
+      pointer-events: none;
+    }
+    
+    .gold-text {
+      background: linear-gradient(135deg, #c9a227, #f4d03f, #c9a227);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .stamp {
+      border: 3px solid #1e40af;
+      border-radius: 50%;
+      padding: 10px;
+      transform: rotate(-15deg);
+    }
+    
+    .reading-passage {
+      background: linear-gradient(to right, #f8fafc, #f1f5f9);
+      border-left: 4px solid #3b82f6;
+    }
+    
+    @media print {
+      .no-print { display: none !important; }
+      .certificate { 
+        width: 100% !important;
+        page-break-inside: avoid;
+      }
+    }
+
+    /* Touch-friendly adjustments for mobile */
+    @media (max-width: 768px) {
+      .option-btn {
+        min-height: 60px;
+      }
+      button {
+        min-height: 48px;
+      }
+    }
+  </style>
+</head>
+<body class="h-full font-sans animated-bg overflow-auto">
+  <div id="app" class="w-full h-full overflow-auto">
+    
+    <!-- Landing Page -->
+    <div id="landing-page" class="min-h-full flex items-center justify-center p-4">
+      <div class="max-w-2xl w-full bg-white/95 backdrop-blur rounded-3xl shadow-2xl p-6 md:p-12 animate-fade">
+        <!-- Header -->
+        <div class="text-center mb-6 md:mb-8">
+          <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl mb-4 md:mb-6 shadow-lg">
+            <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h1 id="main-title" class="font-serif text-2xl md:text-4xl font-bold text-slate-800 mb-2 md:mb-3">UJIAN BAHASA INGGRIS KELAS XII</h1>
+          <h2 class="text-lg md:text-2xl font-semi<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ujian Bahasa Inggris SMK Kelas XII</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    .font-serif { font-family: 'Crimson Pro', Georgia, serif; }
+    .font-sans { font-family: 'Inter', system-ui, sans-serif; }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+    }
+    
+    @keyframes confetti {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-100px) rotate(720deg); opacity: 0; }
+    }
+    
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    .animate-fade { animation: fadeIn 0.6s ease-out forwards; }
+    .animate-slide { animation: slideIn 0.5s ease-out forwards; }
+    .animate-pulse-slow { animation: pulse 2s ease-in-out infinite; }
+    
+    .animated-bg {
+      background: linear-gradient(-45deg, #1e3a8a, #3b82f6, #8b5cf6, #ec4899, #f59e0b);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+    }
+    
+    .option-btn {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .option-btn:hover:not(.selected):not(.correct):not(.incorrect) {
+      transform: translateX(8px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    .progress-bar {
+      transition: width 0.5s ease-out;
+    }
+    
+    .certificate {
+      background: linear-gradient(135deg, #fffef0 0%, #fff8dc 50%, #fffef0 100%);
+      border: 8px double #c9a227;
+      position: relative;
+    }
+    
+    .certificate::before {
+      content: '';
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      right: 15px;
+      bottom: 15px;
+      border: 2px solid #d4af37;
+      pointer-events: none;
+    }
+    
+    .gold-text {
+      background: linear-gradient(135deg, #c9a227, #f4d03f, #c9a227);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .stamp {
+      border: 4px solid #1e40af;
+      border-radius: 50%;
+      padding: 15px;
+      transform: rotate(-15deg);
+    }
+    
+    .reading-passage {
+      background: linear-gradient(to right, #f8fafc, #f1f5f9);
+      border-left: 4px solid #3b82f6;
+    }
+    
+    @media print {
+      .no-print { display: none !important; }
+      .certificate { 
+        width: 100% !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="h-full font-sans animated-bg overflow-auto">
+  <div id="app" class="w-full h-full overflow-auto">
+    
+    <!-- Landing Page -->
+    <div id="landing-page" class="min-h-full flex items-center justify-center p-4">
+      <div class="max-w-2xl w-full bg-white/95 backdrop-blur rounded-3xl shadow-2xl p-8 md:p-12 animate-fade">
+        <!-- Header -->
+        <div class="text-center mb-8">
+          <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl mb-6 shadow-lg">
+            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h1 id="main-title" class="font-serif text-3xl md:text-4xl font-bold text-slate-800 mb-3">UJIAN BAHASA INGGRIS KELAS XII</h1>
+          <h2 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Application Letter & Interview</h2>
+          <p class="text-slate-600">SMK Kelas XII - Kurikulum Merdeka</p>
+        </div>
+        
+        <!-- Info Cards -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+          <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-blue-700">40</div>
+            <div class="text-xs text-blue-600">Soal</div>
+          </div>
+          <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-green-700">70</div>
+            <div class="text-xs text-green-600">KKM</div>
+          </div>
+          <div class="bg-gradient-to-br from-amber-50 to-amber-100 rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-amber-700">90</div>
+            <div class="text-xs text-amber-600">Menit</div>
+          </div>
+          <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-4 text-center">
+            <div class="text-2xl font-bold text-purple-700">A-E</div>
+            <div class="text-xs text-purple-600">Pilihan</div>
+          </div>
+        </div>
+        
+        <!-- Student Form -->
+        <div class="space-y-4 mb-8">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Nama Lengkap Siswa</label>
+            <input type="text" id="student-name" placeholder="Masukkan nama lengkap..." 
+              class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none text-lg">
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">Kelas</label>
+              <input type="text" id="student-class" placeholder="Contoh: XII RPL 1"
+                class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">No. Absen</label>
+              <input type="number" id="student-number" placeholder="No. Absen" min="1" max="40"
+                class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none">
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Nama Sekolah</label>
+            <input type="text" id="school-name" placeholder="Contoh: SMK Negeri 1 Jakarta"
+              class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Nama Guru Mata Pelajaran</label>
+            <input type="text" id="teacher-name" placeholder="Contoh: Dra. Siti Aminah, M.Pd"
+              class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none">
+          </div>
+        </div>
+        
+        <!-- Instructions -->
+        <div class="bg-slate-50 rounded-xl p-5 mb-8">
+          <h3 class="font-semibold text-slate-800 mb-3 flex items-center gap-2">
+            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            Petunjuk Pengerjaan
+          </h3>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Baca setiap teks/passage dengan cermat sebelum menjawab pertanyaan
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Pilih jawaban yang paling tepat dari opsi A, B, C, D, atau E
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Nilai KKM adalah 70 (minimal 28 jawaban benar dari 40 soal)
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Sertifikat KOMPETEN diberikan jika nilai ≥ 70
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Start Button -->
+        <button id="start-btn" onclick="startExam()" 
+          class="w-full py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold text-lg rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+          Mulai Ujian
+        </button>
+        
+        <p class="text-center text-xs text-slate-500 mt-4">
+          Pastikan koneksi internet stabil selama mengerjakan ujian
+        </p>
+      </div>
+    </div>
+    
+    <!-- Exam Page -->
+    <div id="exam-page" class="hidden min-h-full p-4">
+      <div class="max-w-4xl mx-auto">
+        <!-- Exam Header -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-4 mb-4 sticky top-4 z-10">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-800" id="exam-student-name">Nama Siswa</p>
+                <p class="text-xs text-slate-500" id="exam-student-class">Kelas</p>
+              </div>
+            </div>
+            
+            <div class="flex items-center gap-4">
+              <div class="text-center">
+                <div class="text-2xl font-bold text-blue-700" id="timer">90:00</div>
+                <div class="text-xs text-slate-500">Sisa Waktu</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-green-700"><span id="answered-count">0</span>/40</div>
+                <div class="text-xs text-slate-500">Terjawab</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Progress Bar -->
+          <div class="mt-4">
+            <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+              <div id="progress-bar" class="progress-bar h-full bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Question Container -->
+        <div id="question-container" class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-6 md:p-8 mb-4 animate-fade">
+          <!-- Question content will be inserted here -->
+        </div>
+        
+        <!-- TTS Control -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-4 mb-4 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+            </svg>
+            <span class="text-slate-700 font-medium">Dengarkan Soal</span>
+          </div>
+          <div class="flex gap-2">
+            <button id="speak-btn" onclick="speakQuestion()" 
+              class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-all flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              Putar
+            </button>
+            <button id="stop-btn" onclick="stopSpeaking()" 
+              class="px-4 py-2 bg-red-600 hover:bg-red-700 text-white font-medium rounded-lg transition-all flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"/>
+              </svg>
+              Stop
+            </button>
+          </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-4 mb-4">
+          <div class="flex flex-wrap justify-between items-center gap-4">
+            <button id="prev-btn" onclick="prevQuestion()" 
+              class="px-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl transition-all flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+              </svg>
+              Sebelumnya
+            </button>
+            
+            <div class="flex items-center gap-2">
+              <span class="text-slate-600">Soal</span>
+              <span id="current-question-num" class="text-xl font-bold text-blue-700">1</span>
+              <span class="text-slate-600">dari 40</span>
+            </div>
+            
+            <button id="next-btn" onclick="nextQuestion()" 
+              class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-xl transition-all flex items-center gap-2">
+              Selanjutnya
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Question Navigator -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-4">
+          <p class="text-sm font-medium text-slate-700 mb-3">Navigasi Soal:</p>
+          <div id="question-nav" class="grid grid-cols-10 gap-2">
+            <!-- Question number buttons will be inserted here -->
+          </div>
+          <button id="submit-exam-btn" onclick="confirmSubmit()" 
+            class="w-full mt-4 py-3 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white font-semibold rounded-xl shadow-lg transition-all">
+            Selesai & Kumpulkan Jawaban
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Confirmation Modal -->
+    <div id="confirm-modal" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-4">
+      <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-md w-full animate-fade">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-800 mb-2">Konfirmasi Pengumpulan</h3>
+          <p class="text-slate-600 mb-2">Anda yakin ingin mengumpulkan jawaban?</p>
+          <p id="unanswered-warning" class="text-amber-600 font-medium mb-6"></p>
+          <div class="flex gap-3">
+            <button onclick="closeModal()" class="flex-1 py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl transition-all">
+              Kembali
+            </button>
+            <button onclick="submitExam()" class="flex-1 py-3 bg-green-600 hover:bg-green-700 text-white font-medium rounded-xl transition-all">
+              Ya, Kumpulkan
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Result Page -->
+    <div id="result-page" class="hidden min-h-full flex items-center justify-center p-4">
+      <div class="max-w-3xl w-full">
+        <!-- Result Card -->
+        <div id="result-card" class="bg-white/95 backdrop-blur rounded-3xl shadow-2xl p-8 mb-6 animate-fade">
+          <div class="text-center">
+            <div id="result-icon" class="w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-6">
+              <!-- Icon will be inserted based on result -->
+            </div>
+            <h2 id="result-title" class="text-3xl font-bold mb-2"></h2>
+            <p id="result-subtitle" class="text-lg text-slate-600 mb-6"></p>
+            
+            <div class="grid grid-cols-3 gap-4 mb-8">
+              <div class="bg-slate-50 rounded-xl p-4">
+                <div id="result-score" class="text-3xl font-bold text-blue-700"></div>
+                <div class="text-sm text-slate-600">Nilai</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-4">
+                <div id="result-correct" class="text-3xl font-bold text-green-700"></div>
+                <div class="text-sm text-slate-600">Benar</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-4">
+                <div id="result-wrong" class="text-3xl font-bold text-red-600"></div>
+                <div class="text-sm text-slate-600">Salah</div>
+              </div>
+            </div>
+            
+            <div id="result-message" class="p-4 rounded-xl mb-6"></div>
+          </div>
+        </div>
+        
+        <!-- Certificate (shown only if passed) -->
+        <div id="certificate-container" class="hidden">
+          <div id="certificate" class="certificate bg-white rounded-xl shadow-2xl p-8 md:p-12 animate-fade">
+            <div class="text-center relative z-10">
+              <!-- Decorative Elements -->
+              <div class="absolute top-0 left-0 w-24 h-24 opacity-10">
+                <svg viewBox="0 0 100 100" class="w-full h-full text-amber-600">
+                  <path fill="currentColor" d="M50 0L61 39L100 50L61 61L50 100L39 61L0 50L39 39Z"/>
+                </svg>
+              </div>
+              <div class="absolute top-0 right-0 w-24 h-24 opacity-10">
+                <svg viewBox="0 0 100 100" class="w-full h-full text-amber-600">
+                  <path fill="currentColor" d="M50 0L61 39L100 50L61 61L50 100L39 61L0 50L39 39Z"/>
+                </svg>
+              </div>
+              
+              <!-- Header -->
+              <div class="mb-6">
+                <p class="text-sm tracking-widest text-slate-500 uppercase mb-2">Sertifikat Kompetensi</p>
+                <h1 class="font-serif text-4xl md:text-5xl font-bold gold-text mb-2">SERTIFIKAT</h1>
+                <div class="flex items-center justify-center gap-4">
+                  <div class="h-px w-16 bg-gradient-to-r from-transparent to-amber-400"></div>
+                  <svg class="w-6 h-6 text-amber-500" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                  </svg>
+                  <div class="h-px w-16 bg-gradient-to-l from-transparent to-amber-400"></div>
+                </div>
+              </div>
+              
+              <!-- Certificate Body -->
+              <p class="text-slate-600 mb-4">Diberikan kepada:</p>
+              <h2 id="cert-student-name" class="font-serif text-3xl md:text-4xl font-bold text-slate-800 mb-2"></h2>
+              <p id="cert-student-class" class="text-lg text-slate-600 mb-6"></p>
+              
+              <p class="text-slate-600 mb-2">Telah menyelesaikan</p>
+              <h3 class="text-xl font-semibold text-blue-800 mb-1">Ujian Akhir Semester</h3>
+              <p class="text-lg text-slate-700 mb-6">Mata Pelajaran Bahasa Inggris Kelas XII SMK</p>
+              
+              <!-- Score Display -->
+              <div class="inline-block bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300 rounded-xl px-8 py-4 mb-6">
+                <p class="text-sm text-amber-700 mb-1">Nilai yang Diperoleh</p>
+                <p id="cert-score" class="text-5xl font-bold text-amber-600"></p>
+              </div>
+              
+              <div class="mb-8">
+                <span id="cert-status" class="inline-block px-6 py-2 bg-green-100 text-green-800 font-bold text-lg rounded-full border-2 border-green-300"></span>
+              </div>
+              
+              <!-- Footer -->
+              <div class="border-t-2 border-dashed border-amber-200 pt-6 mt-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-end">
+                  <div class="text-center">
+                    <p id="cert-school" class="font-medium text-slate-700"></p>
+                    <p class="text-sm text-slate-500">Sekolah</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="stamp inline-block mb-2">
+                      <svg class="w-10 h-10 text-blue-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                      </svg>
+                    </div>
+                    <p id="cert-date" class="text-sm text-slate-600"></p>
+                  </div>
+                  <div class="text-center">
+                    <p id="cert-teacher" class="font-medium text-slate-700"></p>
+                    <p class="text-sm text-slate-500">Guru Mata Pelajaran</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Print Button -->
+          <div class="text-center mt-6 no-print">
+            <button onclick="window.print()" 
+              class="px-8 py-3 bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-600 hover:to-yellow-600 text-white font-semibold rounded-xl shadow-lg transition-all flex items-center gap-2 mx-auto">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+              </svg>
+              Cetak Sertifikat
+            </button>
+          </div>
+        </div>
+        
+        <!-- Retry Section (shown if failed) -->
+        <div id="retry-section" class="hidden text-center">
+          <button onclick="retryExam()" 
+            class="px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold text-lg rounded-xl shadow-lg transition-all">
+            🔄 Remedial - Ulangi Ujian
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      school_name: 'SMK Negeri 1 Indonesia',
+      teacher_name: 'Drs. Ahmad Subekti, M.Pd',
+      exam_title: 'Ujian Akhir Semester',
+      primary_color: '#1e40af',
+      secondary_color: '#3b82f6',
+      accent_color: '#f59e0b',
+      bg_color: '#0f172a',
+      text_color: '#1e293b'
+    };
+
+    let config = { ...defaultConfig };
+
+    // Exam state
+    let studentData = {};
+    let currentQuestion = 0;
+    let answers = {};
+    let timerInterval = null;
+    let timeRemaining = 90 * 60; // 90 minutes in seconds
+    let examStartTime = null;
+
+    // Questions based on the PDF content
+    const questions = [
+      // Reading Passage 1: Job Application Letter (Questions 1-5)
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">📄 Text for Questions 1-5</p>
+          <div class="text-slate-700 space-y-3 text-sm leading-relaxed">
+            <p><strong>Jl. Merdeka No. 45</strong><br>Surabaya, 60123<br>October 15, 2024</p>
+            <p><strong>Human Resources Manager</strong><br>PT. Global Technology Solutions<br>Jl. Sudirman No. 123<br>Jakarta, 10220</p>
+            <p>Dear Sir/Madam,</p>
+            <p>I am writing to apply for the position of <strong>Junior IT Support Specialist</strong> as advertised on your company website. I recently graduated from SMK Negeri 1 Surabaya with a major in Computer Network Engineering, and I am eager to begin my career in the technology industry.</p>
+            <p>During my studies, I gained hands-on experience in troubleshooting hardware and software issues, setting up local area networks, and providing technical support to teachers and students. I also completed a three-month internship at a local IT company, where I developed my skills in customer service and technical problem-solving.</p>
+            <p>I am proficient in Windows and Linux operating systems, and I have basic knowledge of programming languages such as Python and JavaScript. I am a quick learner, detail-oriented, and able to work both independently and as part of a team.</p>
+            <p>I have enclosed my resume and copies of my certificates for your review. I would welcome the opportunity to discuss how my skills and experience align with your company's needs. Thank you for considering my application.</p>
+            <p>Sincerely,<br><strong>Budi Santoso</strong></p>
+          </div>
+        </div>`,
+        question: "What position is Budi Santoso applying for?",
+        options: [
+          "A. Senior IT Manager",
+          "B. Junior IT Support Specialist",
+          "C. Network Administrator",
+          "D. Software Developer",
+          "E. Computer Technician"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Where did Budi Santoso study?",
+        options: [
+          "A. SMK Negeri 1 Jakarta",
+          "B. SMK Negeri 1 Bandung",
+          "C. SMK Negeri 1 Surabaya",
+          "D. SMK Negeri 1 Semarang",
+          "E. SMK Negeri 1 Yogyakarta"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "How long was Budi's internship experience?",
+        options: [
+          "A. One month",
+          "B. Two months",
+          "C. Three months",
+          "D. Four months",
+          "E. Six months"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Which programming languages does Budi mention in his letter?",
+        options: [
+          "A. Java and C++",
+          "B. Python and JavaScript",
+          "C. PHP and Ruby",
+          "D. C# and Swift",
+          "E. Go and Rust"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What is the purpose of the last paragraph in the letter?",
+        options: [
+          "A. To describe his educational background",
+          "B. To explain his work experience",
+          "C. To request an interview and thank the reader",
+          "D. To list his technical skills",
+          "E. To describe his personality"
+        ],
+        answer: 2
+      },
+
+      // Reading Passage 2: Procedure Text - How to Create a Strong Password (Questions 6-10)
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">📋 Text for Questions 6-10</p>
+          <h3 class="font-bold text-slate-800 mb-3">How to Create a Strong Password</h3>
+          <div class="text-slate-700 space-y-3 text-sm leading-relaxed">
+            <p>In today's digital world, protecting your online accounts is crucial. One of the best ways to keep your information safe is by creating strong passwords. Follow these steps to create a secure password:</p>
+            <ol class="list-decimal pl-5 space-y-2">
+              <li><strong>Use at least 12 characters.</strong> The longer your password, the harder it is to crack. Aim for a minimum of 12 characters.</li>
+              <li><strong>Mix different types of characters.</strong> Include uppercase letters (A-Z), lowercase letters (a-z), numbers (0-9), and special symbols (!@#$%^&*).</li>
+              <li><strong>Avoid personal information.</strong> Don't use your name, birthday, phone number, or other easily guessable information.</li>
+              <li><strong>Don't use common words.</strong> Avoid dictionary words, common phrases, or sequences like "123456" or "password".</li>
+              <li><strong>Create a unique password for each account.</strong> Using the same password for multiple accounts increases your risk if one account is compromised.</li>
+              <li><strong>Consider using a passphrase.</strong> Combine random words to create a memorable but secure password, such as "PurpleTiger$Jumping@Moon42".</li>
+              <li><strong>Change your passwords regularly.</strong> Update your passwords every three to six months for better security.</li>
+            </ol>
+          </div>
+        </div>`,
+        question: "What is the minimum recommended length for a strong password?",
+        options: [
+          "A. 6 characters",
+          "B. 8 characters",
+          "C. 10 characters",
+          "D. 12 characters",
+          "E. 15 characters"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "What type of text is this?",
+        options: [
+          "A. Narrative text",
+          "B. Descriptive text",
+          "C. Procedure text",
+          "D. Report text",
+          "E. Recount text"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Which of the following should NOT be used in a password according to the text?",
+        options: [
+          "A. Special symbols",
+          "B. Uppercase letters",
+          "C. Your birthday",
+          "D. Random numbers",
+          "E. Lowercase letters"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What is a 'passphrase' according to the text?",
+        options: [
+          "A. A password made of numbers only",
+          "B. A combination of random words",
+          "C. Your name spelled backwards",
+          "D. A single dictionary word",
+          "E. Your phone number"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "How often should you change your passwords?",
+        options: [
+          "A. Every week",
+          "B. Every month",
+          "C. Every three to six months",
+          "D. Once a year",
+          "E. Never"
+        ],
+        answer: 2
+      },
+
+      // Reading Passage 3: Explanation Text - How Search Engines Work (Questions 11-15)
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">🔍 Text for Questions 11-15</p>
+          <h3 class="font-bold text-slate-800 mb-3">How Search Engines Work</h3>
+          <div class="text-slate-700 space-y-3 text-sm leading-relaxed">
+            <p>Search engines like Google, Bing, and Yahoo have become essential tools for finding information on the internet. But have you ever wondered how they work? Here's an explanation of the process:</p>
+            <p><strong>Crawling:</strong> Search engines use automated programs called "crawlers" or "spiders" to browse the internet. These crawlers visit web pages, follow links, and collect information about each page they find. This process happens continuously as new content is added to the web.</p>
+            <p><strong>Indexing:</strong> After crawling, the collected information is organized and stored in a massive database called an "index." Think of it as a giant library catalog. The index contains copies of web pages and information about their content, keywords, and other relevant data.</p>
+            <p><strong>Ranking:</strong> When you type a query into a search engine, it searches through its index to find relevant pages. The search engine then ranks these pages based on hundreds of factors, including keyword relevance, page quality, user experience, and how many other websites link to that page.</p>
+            <p><strong>Displaying Results:</strong> Finally, the search engine displays the results on a Search Engine Results Page (SERP). The most relevant and high-quality pages appear at the top, while less relevant pages appear lower in the rankings.</p>
+            <p>Understanding how search engines work can help you create better websites and find information more effectively online.</p>
+          </div>
+        </div>`,
+        question: "What are 'crawlers' or 'spiders' in the context of search engines?",
+        options: [
+          "A. Real insects that browse websites",
+          "B. Automated programs that browse the internet",
+          "C. People who manually check websites",
+          "D. Viruses that attack computers",
+          "E. Special browsers for searching"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What is the purpose of the 'index' in search engines?",
+        options: [
+          "A. To delete unwanted websites",
+          "B. To store and organize collected web page information",
+          "C. To create new websites",
+          "D. To block harmful content",
+          "E. To send emails to website owners"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What does SERP stand for?",
+        options: [
+          "A. Search Engine Ranking Process",
+          "B. Search Engine Results Page",
+          "C. System for Electronic Research Programs",
+          "D. Software for Efficient Result Processing",
+          "E. Standard Engine Rating Protocol"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "According to the text, what factors affect page ranking?",
+        options: [
+          "A. Only the number of words on the page",
+          "B. Only the age of the website",
+          "C. Keyword relevance, page quality, and links from other websites",
+          "D. Only the color scheme of the website",
+          "E. Only the size of images on the page"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What type of text is this passage?",
+        options: [
+          "A. Narrative text",
+          "B. Procedure text",
+          "C. Explanation text",
+          "D. News item",
+          "E. Anecdote"
+        ],
+        answer: 2
+      },
+
+      // Reading Passage 4: Report Text - Artificial Intelligence (Questions 16-20)
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">🤖 Text for Questions 16-20</p>
+          <h3 class="font-bold text-slate-800 mb-3">Artificial Intelligence in Modern Life</h3>
+          <div class="text-slate-700 space-y-3 text-sm leading-relaxed">
+            <p>Artificial Intelligence (AI) refers to computer systems that can perform tasks that typically require human intelligence. These tasks include learning, reasoning, problem-solving, perception, and language understanding. AI has rapidly evolved and is now integrated into many aspects of our daily lives.</p>
+            <p><strong>Types of AI:</strong> There are two main categories of AI. <em>Narrow AI</em> (or Weak AI) is designed for specific tasks, such as voice assistants like Siri and Alexa, recommendation systems on Netflix and Spotify, and facial recognition technology. <em>General AI</em> (or Strong AI) would have human-like cognitive abilities across any task, but this type doesn't exist yet.</p>
+            <p><strong>Applications:</strong> AI is used in healthcare for diagnosing diseases, in transportation for self-driving cars, in education for personalized learning, in customer service through chatbots, and in manufacturing for quality control and automation.</p>
+            <p><strong>Benefits and Concerns:</strong> AI offers many benefits, including increased efficiency, accuracy, and the ability to process vast amounts of data quickly. However, concerns exist about job displacement, privacy issues, and the ethical implications of AI decision-making.</p>
+            <p>As AI continues to develop, it will likely become even more integrated into society, making it important for everyone to understand this technology.</p>
+          </div>
+        </div>`,
+        question: "What is Artificial Intelligence according to the text?",
+        options: [
+          "A. A type of robot",
+          "B. Computer systems that perform tasks requiring human intelligence",
+          "C. A programming language",
+          "D. A social media platform",
+          "E. A video game"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Which of the following is an example of Narrow AI?",
+        options: [
+          "A. A robot that can do any human task",
+          "B. Voice assistants like Siri and Alexa",
+          "C. Human brain",
+          "D. A general-purpose computer",
+          "E. A calculator"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What does the text say about General AI?",
+        options: [
+          "A. It is already widely used",
+          "B. It doesn't exist yet",
+          "C. It is only used in healthcare",
+          "D. It was invented in 2020",
+          "E. It is cheaper than Narrow AI"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Which field uses AI for diagnosing diseases?",
+        options: [
+          "A. Education",
+          "B. Transportation",
+          "C. Healthcare",
+          "D. Entertainment",
+          "E. Agriculture"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What is one concern mentioned about AI?",
+        options: [
+          "A. AI is too expensive",
+          "B. AI is too slow",
+          "C. Job displacement",
+          "D. AI uses too much paper",
+          "E. AI cannot work at night"
+        ],
+        answer: 2
+      },
+
+      // Reading Passage 5: News Item - Cybersecurity Attack (Questions 21-25)
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">📰 Text for Questions 21-25</p>
+          <h3 class="font-bold text-slate-800 mb-3">Major Cybersecurity Breach Affects Millions</h3>
+          <div class="text-slate-700 space-y-3 text-sm leading-relaxed">
+            <p><strong>Jakarta, November 10, 2024</strong> — A major e-commerce platform in Indonesia has reported a significant data breach affecting approximately 15 million users. The company announced the incident yesterday after discovering unauthorized access to their database.</p>
+            <p>According to the company's cybersecurity team, hackers exploited a vulnerability in the website's login system last week. The compromised data includes customer names, email addresses, phone numbers, and encrypted passwords. The company stated that payment information and financial data were stored in a separate, more secure system and were not affected.</p>
+            <p>"We take this matter very seriously and are working around the clock to strengthen our security measures," said the company's Chief Technology Officer, Mr. Hendro Wijaya. "We are cooperating fully with law enforcement agencies and cybersecurity experts to investigate this incident."</p>
+            <p>The company has advised all users to change their passwords immediately and enable two-factor authentication on their accounts. They have also set up a dedicated hotline for affected customers who have questions or concerns.</p>
+            <p>This incident highlights the growing threat of cyberattacks in Indonesia's rapidly expanding digital economy. Experts recommend that all online users regularly update their passwords and be cautious about sharing personal information online.</p>
+          </div>
+        </div>`,
+        question: "How many users were affected by the data breach?",
+        options: [
+          "A. 5 million",
+          "B. 10 million",
+          "C. 15 million",
+          "D. 20 million",
+          "E. 25 million"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What type of company experienced the breach?",
+        options: [
+          "A. A bank",
+          "B. A hospital",
+          "C. An e-commerce platform",
+          "D. A government agency",
+          "E. A school"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Which data was NOT compromised according to the article?",
+        options: [
+          "A. Customer names",
+          "B. Email addresses",
+          "C. Phone numbers",
+          "D. Payment information",
+          "E. Encrypted passwords"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "What did the company advise users to do?",
+        options: [
+          "A. Delete their accounts",
+          "B. Change their passwords and enable two-factor authentication",
+          "C. Stop using the internet",
+          "D. File a lawsuit",
+          "E. Create new accounts with different names"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What is the genre of this text?",
+        options: [
+          "A. Narrative",
+          "B. Procedure",
+          "C. News item",
+          "D. Descriptive",
+          "E. Recount"
+        ],
+        answer: 2
+      },
+
+      // Grammar and Vocabulary Section (Questions 26-35)
+      {
+        passage: `<div class="bg-indigo-50 p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-indigo-700 mb-3">📝 Grammar & Vocabulary Section (Questions 26-35)</p>
+          <p class="text-slate-600 text-sm">Choose the best answer to complete each sentence.</p>
+        </div>`,
+        question: "If I _____ more time, I would learn a new programming language.",
+        options: [
+          "A. have",
+          "B. had",
+          "C. has",
+          "D. having",
+          "E. will have"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "The software _____ by the IT team last week.",
+        options: [
+          "A. was updated",
+          "B. updated",
+          "C. is updating",
+          "D. has updating",
+          "E. updates"
+        ],
+        answer: 0
+      },
+      {
+        passage: null,
+        question: "She suggested that he _____ the new security protocol.",
+        options: [
+          "A. follows",
+          "B. followed",
+          "C. follow",
+          "D. following",
+          "E. to follow"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "The manager asked the team _____ the project by Friday.",
+        options: [
+          "A. complete",
+          "B. completed",
+          "C. completing",
+          "D. to complete",
+          "E. completes"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "Neither the printer _____ the scanner is working properly.",
+        options: [
+          "A. or",
+          "B. nor",
+          "C. and",
+          "D. but",
+          "E. yet"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "The word 'malware' is a combination of 'malicious' and _____.",
+        options: [
+          "A. hardware",
+          "B. software",
+          "C. firmware",
+          "D. freeware",
+          "E. shareware"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "A person who illegally accesses computer systems is called a _____.",
+        options: [
+          "A. programmer",
+          "B. developer",
+          "C. hacker",
+          "D. designer",
+          "E. analyst"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "The opposite of 'upload' is _____.",
+        options: [
+          "A. sideload",
+          "B. offload",
+          "C. download",
+          "D. reload",
+          "E. unload"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "_____ I finish this report, I will help you with your project.",
+        options: [
+          "A. Unless",
+          "B. Although",
+          "C. Despite",
+          "D. Once",
+          "E. Because"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "The presentation was _____ interesting that everyone paid attention.",
+        options: [
+          "A. such",
+          "B. so",
+          "C. too",
+          "D. very",
+          "E. much"
+        ],
+        answer: 1
+      },
+
+      // Dialogue and Conversation Section (Questions 36-40)
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">💬 Dialogue for Questions 36-38</p>
+          <div class="text-slate-700 space-y-2 text-sm leading-relaxed">
+            <p><strong>Customer:</strong> Excuse me, I'm having trouble with my laptop. It keeps showing a blue screen.</p>
+            <p><strong>IT Support:</strong> I'm sorry to hear that. How long has this been happening?</p>
+            <p><strong>Customer:</strong> It started about three days ago after I installed a new program.</p>
+            <p><strong>IT Support:</strong> I see. _____ (36) _____ First, let me run a diagnostic test.</p>
+            <p><strong>Customer:</strong> Okay, thank you. How long will it take?</p>
+            <p><strong>IT Support:</strong> _____ (37) _____ The test usually takes about 15-20 minutes.</p>
+            <p><strong>Customer:</strong> Should I wait here or come back later?</p>
+            <p><strong>IT Support:</strong> _____ (38) _____ I'll call you when it's ready.</p>
+          </div>
+        </div>`,
+        question: "What is the most appropriate expression to fill blank (36)?",
+        options: [
+          "A. That's not my problem.",
+          "B. That might be the cause of the issue.",
+          "C. I don't know what to do.",
+          "D. You should buy a new laptop.",
+          "E. That's impossible to fix."
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What is the most appropriate expression to fill blank (37)?",
+        options: [
+          "A. I have no idea.",
+          "B. It depends on your budget.",
+          "C. It shouldn't take too long.",
+          "D. I can't help you with that.",
+          "E. It will take several weeks."
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What is the most appropriate expression to fill blank (38)?",
+        options: [
+          "A. You must wait here the whole time.",
+          "B. You can come back in about 30 minutes if you like.",
+          "C. Please don't come back.",
+          "D. Wait here and don't move.",
+          "E. Go away and never come back."
+        ],
+        answer: 1
+      },
+      {
+        passage: `<div class="reading-passage p-5 rounded-xl mb-6">
+          <p class="text-sm font-semibold text-blue-700 mb-3">💬 Dialogue for Questions 39-40</p>
+          <div class="text-slate-700 space-y-2 text-sm leading-relaxed">
+            <p><strong>Manager:</strong> Thank you all for attending this meeting. We need to discuss the new project deadline.</p>
+            <p><strong>Employee A:</strong> I think we might need more time. The current deadline seems too tight.</p>
+            <p><strong>Manager:</strong> I understand your concern. _____ (39) _____</p>
+            <p><strong>Employee B:</strong> Maybe we could work in shifts to speed things up?</p>
+            <p><strong>Manager:</strong> _____ (40) _____ Let's discuss this further.</p>
+          </div>
+        </div>`,
+        question: "What is the most appropriate response for blank (39)?",
+        options: [
+          "A. I don't care about your opinion.",
+          "B. That's your problem, not mine.",
+          "C. What specifically do you think needs more time?",
+          "D. The deadline cannot be changed under any circumstances.",
+          "E. You're always complaining."
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What is the most appropriate response for blank (40)?",
+        options: [
+          "A. That's a terrible idea.",
+          "B. That's an interesting suggestion.",
+          "C. Nobody asked for your opinion.",
+          "D. That's not how we do things here.",
+          "E. Keep quiet and listen."
+        ],
+        answer: 1
+      }
+    ];
+
+    // Initialize Element SDK
+    const elementHandler = {
+      defaultConfig: defaultConfig,
+      onConfigChange: async (newConfig) => {
+        config = { ...config, ...newConfig };
+        updateUI();
+      },
+      mapToCapabilities: (cfg) => ({
+        recolorables: [
+          {
+            get: () => cfg.primary_color || defaultConfig.primary_color,
+            set: (v) => { cfg.primary_color = v; window.elementSdk.setConfig({ primary_color: v }); }
+          },
+          {
+            get: () => cfg.secondary_color || defaultConfig.secondary_color,
+            set: (v) => { cfg.secondary_color = v; window.elementSdk.setConfig({ secondary_color: v }); }
+          },
+          {
+            get: () => cfg.accent_color || defaultConfig.accent_color,
+            set: (v) => { cfg.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); }
+          },
+          {
+            get: () => cfg.bg_color || defaultConfig.bg_color,
+            set: (v) => { cfg.bg_color = v; window.elementSdk.setConfig({ bg_color: v }); }
+          },
+          {
+            get: () => cfg.text_color || defaultConfig.text_color,
+            set: (v) => { cfg.text_color = v; window.elementSdk.setConfig({ text_color: v }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      }),
+      mapToEditPanelValues: (cfg) => new Map([
+        ['school_name', cfg.school_name || defaultConfig.school_name],
+        ['teacher_name', cfg.teacher_name || defaultConfig.teacher_name],
+        ['exam_title', cfg.exam_title || defaultConfig.exam_title]
+      ])
+    };
+
+    if (window.elementSdk) {
+      window.elementSdk.init(elementHandler);
+      config = window.elementSdk.config || defaultConfig;
+    }
+
+    function updateUI() {
+      const mainTitle = document.getElementById('main-title');
+      if (mainTitle) {
+        mainTitle.textContent = config.exam_title || defaultConfig.exam_title;
+      }
+    }
+
+    // Start exam function
+    function startExam() {
+      const name = document.getElementById('student-name').value.trim();
+      const studentClass = document.getElementById('student-class').value.trim();
+      const number = document.getElementById('student-number').value;
+      const schoolName = document.getElementById('school-name').value.trim();
+      const teacherName = document.getElementById('teacher-name').value.trim();
+
+      if (!name) {
+        showInlineMessage('student-name', 'Silakan masukkan nama lengkap Anda');
+        return;
+      }
+      if (!studentClass) {
+        showInlineMessage('student-class', 'Silakan masukkan kelas Anda');
+        return;
+      }
+      if (!number) {
+        showInlineMessage('student-number', 'Silakan masukkan nomor absen Anda');
+        return;
+      }
+      if (!schoolName) {
+        showInlineMessage('school-name', 'Silakan masukkan nama sekolah Anda');
+        return;
+      }
+      if (!teacherName) {
+        showInlineMessage('teacher-name', 'Silakan masukkan nama guru mata pelajaran');
+        return;
+      }
+
+      studentData = {
+        name: name,
+        class: studentClass,
+        number: number,
+        school: schoolName,
+        teacher: teacherName
+      };
+
+      examStartTime = new Date();
+      
+      document.getElementById('landing-page').classList.add('hidden');
+      document.getElementById('exam-page').classList.remove('hidden');
+      
+      document.getElementById('exam-student-name').textContent = studentData.name;
+      document.getElementById('exam-student-class').textContent = `${studentData.class} - No. ${studentData.number}`;
+      
+      initQuestionNav();
+      showQuestion(0);
+      startTimer();
+    }
+
+    function showInlineMessage(inputId, message) {
+      const input = document.getElementById(inputId);
+      const existingMsg = input.parentElement.querySelector('.error-message');
+      if (existingMsg) existingMsg.remove();
+      
+      const msgDiv = document.createElement('div');
+      msgDiv.className = 'error-message text-red-500 text-sm mt-1';
+      msgDiv.textContent = message;
+      input.parentElement.appendChild(msgDiv);
+      input.classList.add('border-red-500');
+      
+      setTimeout(() => {
+        msgDiv.remove();
+        input.classList.remove('border-red-500');
+      }, 3000);
+    }
+
+    function initQuestionNav() {
+      const nav = document.getElementById('question-nav');
+      nav.innerHTML = '';
+      
+      for (let i = 0; i < questions.length; i++) {
+        const btn = document.createElement('button');
+        btn.id = `nav-btn-${i}`;
+        btn.className = 'w-full aspect-square rounded-lg text-sm font-medium transition-all bg-slate-100 hover:bg-slate-200 text-slate-700';
+        btn.textContent = i + 1;
+        btn.onclick = () => showQuestion(i);
+        nav.appendChild(btn);
+      }
+    }
+
+    function showQuestion(index) {
+      stopSpeaking(); // Stop any ongoing speech when changing questions
+      currentQuestion = index;
+      const q = questions[index];
+      const container = document.getElementById('question-container');
+      
+      let passageHTML = '';
+      if (q.passage) {
+        passageHTML = q.passage;
+      }
+      
+      let optionsHTML = q.options.map((opt, i) => {
+        let className = 'option-btn w-full text-left p-4 rounded-xl border-2 transition-all ';
+        if (answers[index] === i) {
+          className += 'selected bg-blue-50 border-blue-500 text-blue-800';
+        } else {
+          className += 'bg-white border-slate-200 hover:border-blue-300 text-slate-700';
+        }
+        return `<button class="${className}" onclick="selectAnswer(${i})">${opt}</button>`;
+      }).join('');
+      
+      container.innerHTML = `
+        ${passageHTML}
+        <div class="mb-6">
+          <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-medium mb-3">
+            Soal ${index + 1} dari 40
+          </span>
+          <h3 class="text-lg font-semibold text-slate-800">${q.question}</h3>
+        </div>
+        <div class="space-y-3">
+          ${optionsHTML}
+        </div>
+      `;
+      
+      document.getElementById('current-question-num').textContent = index + 1;
+      updateNavButtons();
+      updateProgress();
+    }
+
+    function selectAnswer(optionIndex) {
+      answers[currentQuestion] = optionIndex;
+      showQuestion(currentQuestion);
+      updateAnsweredCount();
+    }
+
+    function updateNavButtons() {
+      for (let i = 0; i < questions.length; i++) {
+        const btn = document.getElementById(`nav-btn-${i}`);
+        if (i === currentQuestion) {
+          btn.className = 'w-full aspect-square rounded-lg text-sm font-medium transition-all bg-blue-600 text-white ring-2 ring-blue-300';
+        } else if (answers[i] !== undefined) {
+          btn.className = 'w-full aspect-square rounded-lg text-sm font-medium transition-all bg-green-500 text-white';
+        } else {
+          btn.className = 'w-full aspect-square rounded-lg text-sm font-medium transition-all bg-slate-100 hover:bg-slate-200 text-slate-700';
+        }
+      }
+      
+      document.getElementById('prev-btn').disabled = currentQuestion === 0;
+      document.getElementById('prev-btn').classList.toggle('opacity-50', currentQuestion === 0);
+    }
+
+    function updateProgress() {
+      const progress = ((currentQuestion + 1) / questions.length) * 100;
+      document.getElementById('progress-bar').style.width = `${progress}%`;
+    }
+
+    function updateAnsweredCount() {
+      const count = Object.keys(answers).length;
+      document.getElementById('answered-count').textContent = count;
+    }
+
+    function prevQuestion() {
+      if (currentQuestion > 0) {
+        showQuestion(currentQuestion - 1);
+      }
+    }
+
+    function nextQuestion() {
+      if (currentQuestion < questions.length - 1) {
+        showQuestion(currentQuestion + 1);
+      }
+    }
+
+    function startTimer() {
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        timeRemaining--;
+        updateTimerDisplay();
+        
+        if (timeRemaining <= 0) {
+          clearInterval(timerInterval);
+          submitExam();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const minutes = Math.floor(timeRemaining / 60);
+      const seconds = timeRemaining % 60;
+      const display = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+      document.getElementById('timer').textContent = display;
+      
+      if (timeRemaining <= 300) {
+        document.getElementById('timer').classList.add('text-red-600');
+      }
+    }
+
+    function confirmSubmit() {
+      const unanswered = questions.length - Object.keys(answers).length;
+      const warning = document.getElementById('unanswered-warning');
+      
+      if (unanswered > 0) {
+        warning.textContent = `⚠️ Masih ada ${unanswered} soal yang belum dijawab!`;
+      } else {
+        warning.textContent = '✅ Semua soal sudah dijawab.';
+      }
+      
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+    }
+
+    function submitExam() {
+      clearInterval(timerInterval);
+      closeModal();
+      
+      // Calculate score
+      let correct = 0;
+      for (let i = 0; i < questions.length; i++) {
+        if (answers[i] === questions[i].answer) {
+          correct++;
+        }
+      }
+      
+      const score = Math.round((correct / questions.length) * 100);
+      const passed = score >= 70;
+      
+      // Hide exam page, show result page
+      document.getElementById('exam-page').classList.add('hidden');
+      document.getElementById('result-page').classList.remove('hidden');
+      
+      // Update result display
+      const resultIcon = document.getElementById('result-icon');
+      const resultTitle = document.getElementById('result-title');
+      const resultSubtitle = document.getElementById('result-subtitle');
+      const resultMessage = document.getElementById('result-message');
+      
+      if (passed) {
+        resultIcon.className = 'w-24 h-24 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-6 animate-pulse-slow';
+        resultIcon.innerHTML = '<svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>';
+        resultTitle.textContent = '🎉 Selamat! Anda KOMPETEN';
+        resultTitle.className = 'text-3xl font-bold text-green-700 mb-2';
+        resultSubtitle.textContent = 'Anda telah berhasil mencapai standar kompetensi';
+        resultMessage.className = 'p-4 rounded-xl mb-6 bg-green-50 border border-green-200';
+        resultMessage.innerHTML = '<p class="text-green-700">✅ Nilai Anda memenuhi KKM (70). Anda berhak mendapatkan sertifikat kompetensi!</p>';
+        
+        // Show certificate
+        document.getElementById('certificate-container').classList.remove('hidden');
+        document.getElementById('retry-section').classList.add('hidden');
+        
+        // Fill certificate data
+        document.getElementById('cert-student-name').textContent = studentData.name;
+        document.getElementById('cert-student-class').textContent = `Kelas ${studentData.class} - No. Absen ${studentData.number}`;
+        document.getElementById('cert-score').textContent = score;
+        document.getElementById('cert-status').textContent = score >= 90 ? 'SANGAT KOMPETEN' : 'KOMPETEN';
+        document.getElementById('cert-school').textContent = studentData.school;
+        document.getElementById('cert-teacher').textContent = studentData.teacher;
+        document.getElementById('cert-date').textContent = formatDate(examStartTime);
+        
+      } else {
+        resultIcon.className = 'w-24 h-24 bg-gradient-to-br from-amber-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-6';
+        resultIcon.innerHTML = '<svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>';
+        resultTitle.textContent = '📚 Belum Kompeten';
+        resultTitle.className = 'text-3xl font-bold text-amber-700 mb-2';
+        resultSubtitle.textContent = 'Anda perlu belajar lebih giat lagi';
+        resultMessage.className = 'p-4 rounded-xl mb-6 bg-amber-50 border border-amber-200';
+        resultMessage.innerHTML = '<p class="text-amber-700">⚠️ Nilai Anda belum mencapai KKM (70). Silakan pelajari kembali materi dan lakukan remedial.</p>';
+        
+        // Hide certificate, show retry
+        document.getElementById('certificate-container').classList.add('hidden');
+        document.getElementById('retry-section').classList.remove('hidden');
+      }
+      
+      document.getElementById('result-score').textContent = score;
+      document.getElementById('result-correct').textContent = correct;
+      document.getElementById('result-wrong').textContent = questions.length - correct;
+    }
+
+    function formatDate(date) {
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      return date.toLocaleDateString('id-ID', options);
+    }
+
+    // Text-to-Speech functionality
+    let speechSynthesis = window.speechSynthesis;
+    let currentUtterance = null;
+
+    function speakQuestion() {
+      // Stop any ongoing speech
+      stopSpeaking();
+      
+      const q = questions[currentQuestion];
+      
+      // Extract text from passage (remove HTML tags)
+      let passageText = '';
+      if (q.passage) {
+        const tempDiv = document.createElement('div');
+        tempDiv.innerHTML = q.passage;
+        passageText = tempDiv.textContent || tempDiv.innerText || '';
+        passageText = passageText.replace(/📄|📋|🔍|🤖|📰|📝|💬/g, '').trim();
+      }
+      
+      // Prepare the full text to speak
+      let textToSpeak = `Question number ${currentQuestion + 1}. `;
+      
+      if (passageText) {
+        textToSpeak += passageText + ' ';
+      }
+      
+      textToSpeak += q.question + ' ';
+      
+      // Add options
+      q.options.forEach((opt, i) => {
+        textToSpeak += `Option ${String.fromCharCode(65 + i)}. ${opt.substring(3)} `;
+      });
+      
+      // Create utterance
+      currentUtterance = new SpeechSynthesisUtterance(textToSpeak);
+      currentUtterance.lang = 'en-US';
+      currentUtterance.rate = 0.9;
+      currentUtterance.pitch = 1;
+      
+      // Visual feedback
+      const speakBtn = document.getElementById('speak-btn');
+      speakBtn.classList.add('opacity-50');
+      speakBtn.disabled = true;
+      
+      currentUtterance.onend = () => {
+        speakBtn.classList.remove('opacity-50');
+        speakBtn.disabled = false;
+      };
+      
+      currentUtterance.onerror = () => {
+        speakBtn.classList.remove('opacity-50');
+        speakBtn.disabled = false;
+      };
+      
+      // Speak
+      speechSynthesis.speak(currentUtterance);
+    }
+
+    function stopSpeaking() {
+      if (speechSynthesis.speaking) {
+        speechSynthesis.cancel();
+      }
+      const speakBtn = document.getElementById('speak-btn');
+      speakBtn.classList.remove('opacity-50');
+      speakBtn.disabled = false;
+    }
+
+    function retryExam() {
+      // Reset exam state
+      currentQuestion = 0;
+      answers = {};
+      timeRemaining = 90 * 60;
+      
+      // Show exam page
+      document.getElementById('result-page').classList.add('hidden');
+      document.getElementById('exam-page').classList.remove('hidden');
+      
+      // Reinitialize
+      initQuestionNav();
+      showQuestion(0);
+      updateAnsweredCount();
+      startTimer();
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('exam-page').classList.contains('hidden')) return;
+      
+      if (e.key === 'ArrowLeft') prevQuestion();
+      if (e.key === 'ArrowRight') nextQuestion();
+      if (e.key >= '1' && e.key <= '5') {
+        selectAnswer(parseInt(e.key) - 1);
+      }
+    });
+  </script>
+</body>
+</html>
+bold text-blue-700 mb-2">Application Letter & Interview</h2>
+          <p class="text-sm md:text-base text-slate-600">SMK Kelas XII - Kurikulum Merdeka</p>
+        </div>
+        
+        <!-- Info Cards -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6 md:mb-8">
+          <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-3 md:p-4 text-center">
+            <div class="text-xl md:text-2xl font-bold text-blue-700">40</div>
+            <div class="text-xs text-blue-600">Soal</div>
+          </div>
+          <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-3 md:p-4 text-center">
+            <div class="text-xl md:text-2xl font-bold text-green-700">70</div>
+            <div class="text-xs text-green-600">KKM</div>
+          </div>
+          <div class="bg-gradient-to-br from-amber-50 to-amber-100 rounded-xl p-3 md:p-4 text-center">
+            <div class="text-xl md:text-2xl font-bold text-amber-700">90</div>
+            <div class="text-xs text-amber-600">Menit</div>
+          </div>
+          <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-3 md:p-4 text-center">
+            <div class="text-xl md:text-2xl font-bold text-purple-700">A-E</div>
+            <div class="text-xs text-purple-600">Pilihan</div>
+          </div>
+        </div>
+        
+        <!-- Student Form -->
+        <div class="space-y-3 md:space-y-4 mb-6 md:mb-8">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Nama Lengkap Siswa</label>
+            <input type="text" id="student-name" placeholder="Masukkan nama lengkap..." 
+              class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none text-base md:text-lg">
+          </div>
+          <div class="grid grid-cols-2 gap-3 md:gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">Kelas</label>
+              <input type="text" id="student-class" placeholder="XII RPL 1"
+                class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none text-sm md:text-base">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">No. Absen</label>
+              <input type="number" id="student-number" placeholder="No." min="1" max="40"
+                class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none text-sm md:text-base">
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Nama Sekolah</label>
+            <input type="text" id="school-name" placeholder="SMK Negeri 1 Jakarta"
+              class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none text-sm md:text-base">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Nama Guru Mata Pelajaran</label>
+            <input type="text" id="teacher-name" placeholder="Dra. Siti Aminah, M.Pd"
+              class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-blue-500 focus:ring-4 focus:ring-blue-100 transition-all outline-none text-sm md:text-base">
+          </div>
+        </div>
+        
+        <!-- Instructions -->
+        <div class="bg-slate-50 rounded-xl p-4 md:p-5 mb-6 md:mb-8">
+          <h3 class="font-semibold text-slate-800 mb-3 flex items-center gap-2 text-sm md:text-base">
+            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            Petunjuk Pengerjaan
+          </h3>
+          <ul class="text-xs md:text-sm text-slate-600 space-y-2">
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Baca setiap teks/passage dengan cermat sebelum menjawab pertanyaan
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Pilih jawaban yang paling tepat dari opsi A, B, C, D, atau E
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Gunakan fitur Text-to-Speech untuk mendengarkan soal dalam bahasa Inggris
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-blue-500 mt-1">•</span>
+              Sertifikat KOMPETEN diberikan jika nilai ≥ 70
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Start Button -->
+        <button id="start-btn" onclick="startExam()" 
+          class="w-full py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold text-base md:text-lg rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+          Mulai Ujian
+        </button>
+        
+        <p class="text-center text-xs text-slate-500 mt-4">
+          Pastikan koneksi internet stabil selama mengerjakan ujian
+        </p>
+      </div>
+    </div>
+    
+    <!-- Exam Page -->
+    <div id="exam-page" class="hidden min-h-full p-3 md:p-4">
+      <div class="max-w-4xl mx-auto">
+        <!-- Exam Header -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-3 md:p-4 mb-3 md:mb-4 sticky top-3 md:top-4 z-10">
+          <div class="flex flex-wrap items-center justify-between gap-3 md:gap-4">
+            <div class="flex items-center gap-2 md:gap-3">
+              <div class="w-8 h-8 md:w-10 md:h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center">
+                <svg class="w-4 h-4 md:w-5 md:h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-800 text-sm md:text-base" id="exam-student-name">Nama Siswa</p>
+                <p class="text-xs text-slate-500" id="exam-student-class">Kelas</p>
+              </div>
+            </div>
+            
+            <div class="flex items-center gap-3 md:gap-4">
+              <div class="text-center">
+                <div class="text-lg md:text-2xl font-bold text-blue-700" id="timer">90:00</div>
+                <div class="text-xs text-slate-500">Waktu</div>
+              </div>
+              <div class="text-center">
+                <div class="text-lg md:text-2xl font-bold text-green-700"><span id="answered-count">0</span>/40</div>
+                <div class="text-xs text-slate-500">Jawaban</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Progress Bar -->
+          <div class="mt-3 md:mt-4">
+            <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+              <div id="progress-bar" class="progress-bar h-full bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Question Container -->
+        <div id="question-container" class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-4 md:p-8 mb-3 md:mb-4 animate-fade">
+          <!-- Question content will be inserted here -->
+        </div>
+        
+        <!-- TTS Control -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-3 md:p-4 mb-3 md:mb-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
+          <div class="flex items-center gap-2 md:gap-3">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+            </svg>
+            <span class="text-slate-700 font-medium text-sm md:text-base">Dengarkan Soal</span>
+          </div>
+          <div class="flex gap-2 w-full md:w-auto">
+            <button id="speak-btn" onclick="speakQuestion()" 
+              class="flex-1 md:flex-none px-4 py-2 md:py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-all flex items-center justify-center gap-2 text-sm md:text-base">
+              <svg class="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              Putar
+            </button>
+            <button id="stop-btn" onclick="stopSpeaking()" 
+              class="flex-1 md:flex-none px-4 py-2 md:py-2.5 bg-red-600 hover:bg-red-700 text-white font-medium rounded-lg transition-all flex items-center justify-center gap-2 text-sm md:text-base">
+              <svg class="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"/>
+              </svg>
+              Stop
+            </button>
+          </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-3 md:p-4 mb-3 md:mb-4">
+          <div class="flex flex-wrap justify-between items-center gap-3 md:gap-4">
+            <button id="prev-btn" onclick="prevQuestion()" 
+              class="px-4 md:px-6 py-2.5 md:py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl transition-all flex items-center gap-2 text-sm md:text-base">
+              <svg class="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+              </svg>
+              <span class="hidden md:inline">Sebelumnya</span>
+              <span class="md:hidden">Prev</span>
+            </button>
+            
+            <div class="flex items-center gap-2">
+              <span class="text-slate-600 text-sm md:text-base">Soal</span>
+              <span id="current-question-num" class="text-lg md:text-xl font-bold text-blue-700">1</span>
+              <span class="text-slate-600 text-sm md:text-base">/ 40</span>
+            </div>
+            
+            <button id="next-btn" onclick="nextQuestion()" 
+              class="px-4 md:px-6 py-2.5 md:py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-xl transition-all flex items-center gap-2 text-sm md:text-base">
+              <span class="hidden md:inline">Selanjutnya</span>
+              <span class="md:hidden">Next</span>
+              <svg class="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Question Navigator -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-3 md:p-4">
+          <p class="text-xs md:text-sm font-medium text-slate-700 mb-3">Navigasi Soal:</p>
+          <div id="question-nav" class="grid grid-cols-10 gap-1.5 md:gap-2">
+            <!-- Question number buttons will be inserted here -->
+          </div>
+          <button id="submit-exam-btn" onclick="confirmSubmit()" 
+            class="w-full mt-3 md:mt-4 py-3 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white font-semibold rounded-xl shadow-lg transition-all text-sm md:text-base">
+            Selesai & Kumpulkan Jawaban
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Confirmation Modal -->
+    <div id="confirm-modal" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-4">
+      <div class="bg-white rounded-2xl shadow-2xl p-5 md:p-6 max-w-md w-full animate-fade">
+        <div class="text-center">
+          <div class="w-14 h-14 md:w-16 md:h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 md:w-8 md:h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg md:text-xl font-bold text-slate-800 mb-2">Konfirmasi Pengumpulan</h3>
+          <p class="text-sm md:text-base text-slate-600 mb-2">Anda yakin ingin mengumpulkan jawaban?</p>
+          <p id="unanswered-warning" class="text-sm md:text-base text-amber-600 font-medium mb-5 md:mb-6"></p>
+          <div class="flex gap-3">
+            <button onclick="closeModal()" class="flex-1 py-2.5 md:py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl transition-all text-sm md:text-base">
+              Kembali
+            </button>
+            <button onclick="submitExam()" class="flex-1 py-2.5 md:py-3 bg-green-600 hover:bg-green-700 text-white font-medium rounded-xl transition-all text-sm md:text-base">
+              Ya, Kumpulkan
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Result Page -->
+    <div id="result-page" class="hidden min-h-full p-3 md:p-4 overflow-auto">
+      <div class="max-w-4xl mx-auto">
+        
+        <!-- Certificate (shown immediately) -->
+        <div id="certificate-container" class="mb-4 md:mb-6">
+          <div id="certificate" class="certificate bg-white rounded-xl shadow-2xl p-4 md:p-8 lg:p-12 animate-fade">
+            <div class="text-center relative z-10">
+              <!-- Decorative Elements -->
+              <div class="absolute top-0 left-0 w-12 h-12 md:w-20 md:h-20 opacity-10">
+                <svg viewBox="0 0 100 100" class="w-full h-full text-amber-600">
+                  <path fill="currentColor" d="M50 0L61 39L100 50L61 61L50 100L39 61L0 50L39 39Z"/>
+                </svg>
+              </div>
+              <div class="absolute top-0 right-0 w-12 h-12 md:w-20 md:h-20 opacity-10">
+                <svg viewBox="0 0 100 100" class="w-full h-full text-amber-600">
+                  <path fill="currentColor" d="M50 0L61 39L100 50L61 61L50 100L39 61L0 50L39 39Z"/>
+                </svg>
+              </div>
+              
+              <!-- Header -->
+              <div class="mb-3 md:mb-6">
+                <p class="text-xs tracking-widest text-slate-500 uppercase mb-1 md:mb-2">Sertifikat Kompetensi</p>
+                <h1 class="font-serif text-2xl md:text-4xl lg:text-5xl font-bold gold-text mb-2">SERTIFIKAT</h1>
+                <div class="flex items-center justify-center gap-2 md:gap-4">
+                  <div class="h-px w-8 md:w-16 bg-gradient-to-r from-transparent to-amber-400"></div>
+                  <svg class="w-4 h-4 md:w-6 md:h-6 text-amber-500" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                  </svg>
+                  <div class="h-px w-8 md:w-16 bg-gradient-to-l from-transparent to-amber-400"></div>
+                </div>
+              </div>
+              
+              <!-- Certificate Body -->
+              <p class="text-xs md:text-base text-slate-600 mb-2 md:mb-4">Diberikan kepada:</p>
+              <h2 id="cert-student-name" class="font-serif text-xl md:text-3xl lg:text-4xl font-bold text-slate-800 mb-1 md:mb-2"></h2>
+              <p id="cert-student-class" class="text-sm md:text-lg text-slate-600 mb-3 md:mb-6"></p>
+              
+              <p class="text-xs md:text-base text-slate-600 mb-1 md:mb-2">Telah menyelesaikan</p>
+              <h3 class="text-base md:text-xl font-semibold text-blue-800 mb-1">Ujian Bahasa Inggris</h3>
+              <p class="text-sm md:text-lg text-slate-700 mb-3 md:mb-6">Application Letter & Interview - Kelas XII SMK</p>
+              
+              <!-- Score Display -->
+              <div class="inline-block bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300 rounded-xl px-5 md:px-8 py-2.5 md:py-4 mb-3 md:mb-6">
+                <p class="text-xs text-amber-700 mb-0.5 md:mb-1">Nilai yang Diperoleh</p>
+                <p id="cert-score" class="text-3xl md:text-5xl font-bold text-amber-600"></p>
+              </div>
+              
+              <div class="mb-4 md:mb-8">
+                <span id="cert-status" class="inline-block px-4 md:px-6 py-1.5 md:py-2 text-sm md:text-lg font-bold rounded-full border-2"></span>
+              </div>
+              
+              <!-- Footer -->
+              <div class="border-t-2 border-dashed border-amber-200 pt-3 md:pt-6 mt-3 md:mt-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-6 items-end text-xs md:text-base">
+                  <div class="text-center">
+                    <p id="cert-school" class="font-medium text-slate-700"></p>
+                    <p class="text-xs text-slate-500">Sekolah</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="stamp inline-block mb-2">
+                      <svg class="w-7 h-7 md:w-10 md:h-10 text-blue-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                      </svg>
+                    </div>
+                    <p id="cert-date" class="text-xs text-slate-600"></p>
+                  </div>
+                  <div class="text-center">
+                    <p id="cert-teacher" class="font-medium text-slate-700"></p>
+                    <p class="text-xs text-slate-500">Guru Mata Pelajaran</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Print Button -->
+          <div class="text-center mt-3 md:mt-6 no-print">
+            <button onclick="window.print()" 
+              class="w-full md:w-auto px-5 md:px-8 py-3 bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-600 hover:to-yellow-600 text-white text-sm md:text-base font-semibold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 mx-auto">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+              </svg>
+              Cetak / Screenshot Sertifikat
+            </button>
+          </div>
+        </div>
+
+        <!-- Result Summary Card -->
+        <div id="result-card" class="bg-white/95 backdrop-blur rounded-2xl shadow-xl p-5 md:p-8 mb-3 md:mb-4 animate-fade">
+          <div class="text-center">
+            <div id="result-icon" class="w-16 h-16 md:w-24 md:h-24 rounded-full flex items-center justify-center mx-auto mb-4 md:mb-6">
+              <!-- Icon will be inserted based on result -->
+            </div>
+            <h2 id="result-title" class="text-xl md:text-3xl font-bold mb-2"></h2>
+            <p id="result-subtitle" class="text-sm md:text-lg text-slate-600 mb-4 md:mb-6"></p>
+            
+            <div class="grid grid-cols-3 gap-2 md:gap-4 mb-4 md:mb-8">
+              <div class="bg-slate-50 rounded-xl p-3 md:p-4">
+                <div id="result-score" class="text-2xl md:text-3xl font-bold text-blue-700"></div>
+                <div class="text-xs md:text-sm text-slate-600">Nilai</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-3 md:p-4">
+                <div id="result-correct" class="text-2xl md:text-3xl font-bold text-green-700"></div>
+                <div class="text-xs md:text-sm text-slate-600">Benar</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-3 md:p-4">
+                <div id="result-wrong" class="text-2xl md:text-3xl font-bold text-red-600"></div>
+                <div class="text-xs md:text-sm text-slate-600">Salah</div>
+              </div>
+            </div>
+            
+            <div id="result-message" class="p-3 md:p-4 rounded-xl mb-4 md:mb-6 text-xs md:text-base"></div>
+          </div>
+        </div>
+        
+        <!-- Action Button (Always Shown) -->
+        <div class="text-center">
+          <button id="retry-btn" onclick="retryExam()" 
+            class="w-full md:w-auto px-6 md:px-8 py-3 md:py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold text-sm md:text-lg rounded-xl shadow-lg transition-all">
+            <span id="retry-text">🔄 Remedial - Ulangi Ujian</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      school_name: 'SMK Negeri 1 Indonesia',
+      teacher_name: 'Drs. Ahmad Subekti, M.Pd',
+      exam_title: 'Ujian Bahasa Inggris Kelas XII',
+      primary_color: '#1e40af',
+      secondary_color: '#3b82f6',
+      accent_color: '#f59e0b',
+      bg_color: '#0f172a',
+      text_color: '#1e293b'
+    };
+
+    let config = { ...defaultConfig };
+
+    // Exam state
+    let studentData = {};
+    let currentQuestion = 0;
+    let answers = {};
+    let timerInterval = null;
+    let timeRemaining = 90 * 60; // 90 minutes in seconds
+    let examStartTime = null;
+
+    // Questions based on Application Letter & Interview topics
+    const questions = [
+      // Reading Passage 1: Job Application Letter (Questions 1-5)
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">📄 Text for Questions 1-5</p>
+          <div class="text-slate-700 space-y-2 md:space-y-3 text-xs md:text-sm leading-relaxed">
+            <p><strong>Jl. Merdeka No. 45</strong><br>Surabaya, 60123<br>October 15, 2024</p>
+            <p><strong>Human Resources Manager</strong><br>PT. Global Technology Solutions<br>Jl. Sudirman No. 123<br>Jakarta, 10220</p>
+            <p>Dear Sir/Madam,</p>
+            <p>I am writing to apply for the position of <strong>Junior IT Support Specialist</strong> as advertised on your company website. I recently graduated from SMK Negeri 1 Surabaya with a major in Computer Network Engineering, and I am eager to begin my career in the technology industry.</p>
+            <p>During my studies, I gained hands-on experience in troubleshooting hardware and software issues, setting up local area networks, and providing technical support to teachers and students. I also completed a three-month internship at a local IT company, where I developed my skills in customer service and technical problem-solving.</p>
+            <p>I am proficient in Windows and Linux operating systems, and I have basic knowledge of programming languages such as Python and JavaScript. I am a quick learner, detail-oriented, and able to work both independently and as part of a team.</p>
+            <p>I have enclosed my resume and copies of my certificates for your review. I would welcome the opportunity to discuss how my skills and experience align with your company's needs. Thank you for considering my application.</p>
+            <p>Sincerely,<br><strong>Budi Santoso</strong></p>
+          </div>
+        </div>`,
+        question: "What position is Budi Santoso applying for?",
+        options: [
+          "A. Senior IT Manager",
+          "B. Junior IT Support Specialist",
+          "C. Network Administrator",
+          "D. Software Developer",
+          "E. Computer Technician"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Where did Budi Santoso study?",
+        options: [
+          "A. SMK Negeri 1 Jakarta",
+          "B. SMK Negeri 1 Bandung",
+          "C. SMK Negeri 1 Surabaya",
+          "D. SMK Negeri 1 Semarang",
+          "E. SMK Negeri 1 Yogyakarta"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "How long was Budi's internship experience?",
+        options: [
+          "A. One month",
+          "B. Two months",
+          "C. Three months",
+          "D. Four months",
+          "E. Six months"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Which programming languages does Budi mention in his letter?",
+        options: [
+          "A. Java and C++",
+          "B. Python and JavaScript",
+          "C. PHP and Ruby",
+          "D. C# and Swift",
+          "E. Go and Rust"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What is the purpose of the last paragraph in the letter?",
+        options: [
+          "A. To describe his educational background",
+          "B. To explain his work experience",
+          "C. To request an interview and thank the reader",
+          "D. To list his technical skills",
+          "E. To describe his personality"
+        ],
+        answer: 2
+      },
+
+      // Job Interview Dialogue (Questions 6-10)
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">💼 Text for Questions 6-10</p>
+          <h3 class="font-bold text-slate-800 mb-3 text-sm md:text-base">Job Interview Dialogue</h3>
+          <div class="text-slate-700 space-y-2 text-xs md:text-sm leading-relaxed">
+            <p><strong>Interviewer:</strong> Good morning. Please have a seat. Can you tell me a little about yourself?</p>
+            <p><strong>Applicant:</strong> Good morning. Thank you for having me. My name is Sarah, and I recently graduated from SMK with a diploma in Software Engineering. During my studies, I developed several mobile applications and participated in a national programming competition.</p>
+            <p><strong>Interviewer:</strong> That's impressive. What made you interested in applying to our company?</p>
+            <p><strong>Applicant:</strong> I've been following your company's work in developing educational apps, and I'm passionate about using technology to improve learning. Your recent project on interactive learning platforms really inspired me.</p>
+            <p><strong>Interviewer:</strong> Can you describe a challenging project you've worked on and how you handled it?</p>
+            <p><strong>Applicant:</strong> During my final project, I developed a school management system. The biggest challenge was integrating multiple databases while maintaining fast performance. I solved it by optimizing queries and implementing caching strategies.</p>
+            <p><strong>Interviewer:</strong> What are your strengths and weaknesses?</p>
+            <p><strong>Applicant:</strong> My strength is my ability to learn new technologies quickly. As for weaknesses, I sometimes focus too much on perfecting details, but I'm working on balancing quality with meeting deadlines.</p>
+            <p><strong>Interviewer:</strong> Do you have any questions for us?</p>
+            <p><strong>Applicant:</strong> Yes, could you tell me more about the team I would be working with and what a typical day would look like?</p>
+          </div>
+        </div>`,
+        question: "What is Sarah's educational background?",
+        options: [
+          "A. University degree in Computer Science",
+          "B. SMK diploma in Software Engineering",
+          "C. Bachelor's in Information Technology",
+          "D. Certificate in Web Development",
+          "E. Master's in Computer Engineering"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Why is Sarah interested in the company?",
+        options: [
+          "A. Because of the high salary",
+          "B. Because it's close to her home",
+          "C. Because she's passionate about educational technology",
+          "D. Because her friend works there",
+          "E. Because it's a famous company"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What was the main challenge in Sarah's final project?",
+        options: [
+          "A. Finding team members",
+          "B. Getting funding",
+          "C. Integrating databases while maintaining performance",
+          "D. Learning programming languages",
+          "E. Presenting to teachers"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What does Sarah identify as her weakness?",
+        options: [
+          "A. She doesn't know programming",
+          "B. She's always late",
+          "C. She focuses too much on perfecting details",
+          "D. She can't work in teams",
+          "E. She doesn't like challenges"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What question does Sarah ask the interviewer?",
+        options: [
+          "A. About salary and benefits",
+          "B. About vacation days",
+          "C. About the team and typical work day",
+          "D. About company history",
+          "E. About parking facilities"
+        ],
+        answer: 2
+      },
+
+      // Application Letter Components (Questions 11-15)
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">📋 Text for Questions 11-15</p>
+          <h3 class="font-bold text-slate-800 mb-3 text-sm md:text-base">Parts of an Application Letter</h3>
+          <div class="text-slate-700 space-y-2 md:space-y-3 text-xs md:text-sm leading-relaxed">
+            <p>A well-written application letter typically contains several key components:</p>
+            <p><strong>1. Heading:</strong> Your address and the date, followed by the employer's address.</p>
+            <p><strong>2. Salutation:</strong> A formal greeting such as "Dear Mr. Smith" or "Dear Hiring Manager."</p>
+            <p><strong>3. Opening Paragraph:</strong> State the position you're applying for and where you found the job listing. Include a brief statement about why you're interested.</p>
+            <p><strong>4. Body Paragraphs:</strong> Highlight your relevant skills, experience, and qualifications. Explain how your background makes you a good fit for the position.</p>
+            <p><strong>5. Closing Paragraph:</strong> Express your interest in an interview, thank the reader, and provide your contact information.</p>
+            <p><strong>6. Signature:</strong> End with "Sincerely" or "Yours faithfully," followed by your name.</p>
+          </div>
+        </div>`,
+        question: "What information should be included in the heading of an application letter?",
+        options: [
+          "A. Only your name",
+          "B. Your address, date, and employer's address",
+          "C. Just the company name",
+          "D. Your phone number only",
+          "E. Your social media accounts"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Which is an appropriate salutation for an application letter?",
+        options: [
+          "A. Hey there!",
+          "B. What's up?",
+          "C. Dear Hiring Manager",
+          "D. Hi friend",
+          "E. Hello buddy"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What should you include in the opening paragraph?",
+        options: [
+          "A. Your life story",
+          "B. A joke to break the ice",
+          "C. The position you're applying for and where you found it",
+          "D. Your favorite hobbies",
+          "E. A request for higher salary"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What is the purpose of the body paragraphs?",
+        options: [
+          "A. To complain about previous jobs",
+          "B. To highlight relevant skills and explain your fit for the position",
+          "C. To discuss your personal problems",
+          "D. To criticize other companies",
+          "E. To share gossip"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "How should you end an application letter?",
+        options: [
+          "A. See ya!",
+          "B. Bye bye",
+          "C. Sincerely, followed by your name",
+          "D. Cheers!",
+          "E. Whatever"
+        ],
+        answer: 2
+      },
+
+      // Interview Preparation (Questions 16-20)
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">🎯 Text for Questions 16-20</p>
+          <h3 class="font-bold text-slate-800 mb-3 text-sm md:text-base">Preparing for a Job Interview</h3>
+          <div class="text-slate-700 space-y-2 md:space-y-3 text-xs md:text-sm leading-relaxed">
+            <p>Proper preparation is essential for a successful job interview. Here are key steps to follow:</p>
+            <p><strong>Research the Company:</strong> Learn about the company's mission, products, services, and recent news. This shows your genuine interest and helps you ask informed questions.</p>
+            <p><strong>Practice Common Questions:</strong> Prepare answers for typical interview questions like "Tell me about yourself," "Why do you want to work here?" and "What are your strengths and weaknesses?"</p>
+            <p><strong>Dress Appropriately:</strong> Choose professional attire that's appropriate for the company culture. When in doubt, it's better to be slightly overdressed than underdressed.</p>
+            <p><strong>Arrive Early:</strong> Plan to arrive 10-15 minutes before your scheduled time. This shows punctuality and gives you time to compose yourself.</p>
+            <p><strong>Bring Necessary Documents:</strong> Bring multiple copies of your resume, a list of references, and any certificates or portfolio items that showcase your work.</p>
+            <p><strong>Prepare Questions:</strong> Have thoughtful questions ready to ask the interviewer about the role, team, or company. This demonstrates your interest and engagement.</p>
+            <p><strong>Follow Up:</strong> Send a thank-you email within 24 hours of the interview, reiterating your interest and thanking them for their time.</p>
+          </div>
+        </div>`,
+        question: "Why is it important to research the company before an interview?",
+        options: [
+          "A. To show off your internet skills",
+          "B. To demonstrate genuine interest and ask informed questions",
+          "C. To find gossip about employees",
+          "D. To compare salaries with other companies",
+          "E. To find reasons not to work there"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What is recommended regarding interview attire?",
+        options: [
+          "A. Wear casual clothes always",
+          "B. Dress exactly like the interviewer",
+          "C. Choose professional attire; better to be slightly overdressed",
+          "D. Wear expensive branded clothes only",
+          "E. Wear whatever you want"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "How early should you arrive for an interview?",
+        options: [
+          "A. Exactly on time",
+          "B. 10-15 minutes early",
+          "C. 1 hour early",
+          "D. 5 minutes late",
+          "E. Anytime is fine"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What documents should you bring to an interview?",
+        options: [
+          "A. Only your ID card",
+          "B. Nothing, they have everything",
+          "C. Multiple copies of resume, references, and certificates",
+          "D. Your diploma only",
+          "E. Family photos"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "When should you send a thank-you email after an interview?",
+        options: [
+          "A. After one week",
+          "B. Within 24 hours",
+          "C. After one month",
+          "D. Never, it's not necessary",
+          "E. Only if you get the job"
+        ],
+        answer: 1
+      },
+
+      // Email Application (Questions 21-25)
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">📧 Text for Questions 21-25</p>
+          <h3 class="font-bold text-slate-800 mb-3 text-sm md:text-base">Email Job Application Example</h3>
+          <div class="text-slate-700 space-y-2 text-xs md:text-sm leading-relaxed">
+            <p><strong>To:</strong> hr@techcompany.com</p>
+            <p><strong>Subject:</strong> Application for Junior Web Developer Position</p>
+            <p><strong>Dear Ms. Johnson,</strong></p>
+            <p>I am writing to express my interest in the Junior Web Developer position advertised on LinkedIn. As a recent graduate of SMK Negeri 5 Jakarta with a specialization in Web Development, I am excited about the opportunity to contribute to your innovative team.</p>
+            <p>Throughout my education, I have gained extensive experience in HTML, CSS, JavaScript, and React. I completed an internship at a digital marketing agency where I developed responsive websites and collaborated with designers to create user-friendly interfaces. My final project, an e-commerce platform, received recognition for its clean design and functionality.</p>
+            <p>I am particularly drawn to your company because of your commitment to creating accessible web solutions. I believe my technical skills and passion for inclusive design would make me a valuable addition to your team.</p>
+            <p>I have attached my resume, portfolio link, and certificates for your review. I would welcome the opportunity to discuss how my skills align with your team's needs. Thank you for considering my application.</p>
+            <p>Best regards,<br>Dewi Kusuma<br>Phone: 0812-3456-7890<br>Email: dewi.kusuma@email.com<br>Portfolio: www.dewikusuma.com</p>
+          </div>
+        </div>`,
+        question: "What position is Dewi applying for?",
+        options: [
+          "A. Senior Web Developer",
+          "B. Junior Web Developer",
+          "C. Web Designer",
+          "D. Digital Marketer",
+          "E. Project Manager"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Where did Dewi find the job posting?",
+        options: [
+          "A. On Facebook",
+          "B. On Instagram",
+          "C. On LinkedIn",
+          "D. In a newspaper",
+          "E. From a friend"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Where did Dewi complete her internship?",
+        options: [
+          "A. At a bank",
+          "B. At a school",
+          "C. At a digital marketing agency",
+          "D. At a hospital",
+          "E. At a government office"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "What was special about Dewi's final project?",
+        options: [
+          "A. It was never completed",
+          "B. It received recognition for its clean design and functionality",
+          "C. It was the most expensive",
+          "D. It was done alone without help",
+          "E. It used old technology"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "What additional information does Dewi provide at the end?",
+        options: [
+          "A. Her favorite color",
+          "B. Her hobbies",
+          "C. Her contact details and portfolio link",
+          "D. Her family background",
+          "E. Her salary expectations"
+        ],
+        answer: 2
+      },
+
+      // Grammar and Vocabulary Section (Questions 26-35)
+      {
+        passage: `<div class="bg-indigo-50 p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-indigo-700 mb-3">📝 Grammar & Vocabulary Section (Questions 26-35)</p>
+          <p class="text-slate-600 text-xs md:text-sm">Choose the best answer to complete each sentence.</p>
+        </div>`,
+        question: "I am writing to apply _____ the position of Marketing Assistant.",
+        options: [
+          "A. in",
+          "B. for",
+          "C. at",
+          "D. on",
+          "E. with"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "She _____ her resume to the company last week.",
+        options: [
+          "A. send",
+          "B. sends",
+          "C. sent",
+          "D. sending",
+          "E. will send"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "I would be grateful if you _____ consider my application.",
+        options: [
+          "A. will",
+          "B. would",
+          "C. can",
+          "D. may",
+          "E. shall"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "The interviewer asked me _____ my previous work experience.",
+        options: [
+          "A. about",
+          "B. for",
+          "C. with",
+          "D. in",
+          "E. at"
+        ],
+        answer: 0
+      },
+      {
+        passage: null,
+        question: "I have _____ in customer service for three years.",
+        options: [
+          "A. work",
+          "B. works",
+          "C. worked",
+          "D. working",
+          "E. to work"
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Thank you for _____ the time to review my application.",
+        options: [
+          "A. take",
+          "B. took",
+          "C. taken",
+          "D. taking",
+          "E. to take"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "I am _____ forward to hearing from you.",
+        options: [
+          "A. look",
+          "B. looks",
+          "C. looked",
+          "D. looking",
+          "E. to look"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "She is highly _____ for the position due to her extensive experience.",
+        options: [
+          "A. qualify",
+          "B. qualified",
+          "C. qualification",
+          "D. qualifying",
+          "E. qualifies"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "During the interview, I _____ about my strengths and weaknesses.",
+        options: [
+          "A. ask",
+          "B. asking",
+          "C. am asked",
+          "D. was asked",
+          "E. have asked"
+        ],
+        answer: 3
+      },
+      {
+        passage: null,
+        question: "I believe I _____ a valuable contribution to your team.",
+        options: [
+          "A. can make",
+          "B. can makes",
+          "C. can making",
+          "D. can made",
+          "E. can to make"
+        ],
+        answer: 0
+      },
+
+      // Interview Etiquette & Scenarios (Questions 36-40)
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">🤝 Scenario for Questions 36-38</p>
+          <div class="text-slate-700 space-y-2 text-xs md:text-sm leading-relaxed">
+            <p><strong>Interviewer:</strong> Can you tell me about a time when you faced a difficult situation at work or school and how you handled it?</p>
+            <p><strong>Candidate:</strong> _____ (36) _____</p>
+            <p><strong>Interviewer:</strong> That's a good example. What did you learn from that experience?</p>
+            <p><strong>Candidate:</strong> _____ (37) _____</p>
+            <p><strong>Interviewer:</strong> Excellent. How would you apply that lesson to this position?</p>
+            <p><strong>Candidate:</strong> _____ (38) _____</p>
+          </div>
+        </div>`,
+        question: "Which is the best response for blank (36)?",
+        options: [
+          "A. I don't remember any difficult situations.",
+          "B. Yes, during my internship, a client was unhappy with our project timeline. I organized a meeting to understand their concerns and proposed a revised schedule.",
+          "C. I always avoid difficult situations.",
+          "D. That's a hard question.",
+          "E. Can we skip this question?"
+        ],
+        answer: 1
+      },
+      {
+        passage: null,
+        question: "Which is the best response for blank (37)?",
+        options: [
+          "A. Nothing really.",
+          "B. I don't like learning from mistakes.",
+          "C. I learned the importance of clear communication and proactive problem-solving.",
+          "D. I learned that work is difficult.",
+          "E. I learned to avoid clients."
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Which is the best response for blank (38)?",
+        options: [
+          "A. I don't think it's relevant.",
+          "B. I would ensure regular communication with clients and team members to prevent misunderstandings and address concerns early.",
+          "C. I would just do my job.",
+          "D. I wouldn't apply it.",
+          "E. I don't know."
+        ],
+        answer: 1
+      },
+      {
+        passage: `<div class="reading-passage p-4 md:p-5 rounded-xl mb-4 md:mb-6">
+          <p class="text-xs md:text-sm font-semibold text-blue-700 mb-3">💼 Final Interview Questions (Questions 39-40)</p>
+          <div class="text-slate-700 space-y-2 text-xs md:text-sm leading-relaxed">
+            <p><strong>Interviewer:</strong> Where do you see yourself in five years?</p>
+            <p><strong>Candidate:</strong> _____ (39) _____</p>
+            <p><strong>Interviewer:</strong> That's great. Do you have any questions for me?</p>
+            <p><strong>Candidate:</strong> _____ (40) _____</p>
+          </div>
+        </div>`,
+        question: "Which is the most appropriate response for blank (39)?",
+        options: [
+          "A. I don't think about the future.",
+          "B. I plan to own this company.",
+          "C. I see myself taking on more responsibilities and developing expertise in this field while contributing to the company's growth.",
+          "D. I'll probably be doing the same job.",
+          "E. I don't know, maybe somewhere else."
+        ],
+        answer: 2
+      },
+      {
+        passage: null,
+        question: "Which is the most appropriate question for blank (40)?",
+        options: [
+          "A. When can I take a vacation?",
+          "B. How much will I get paid?",
+          "C. Can you tell me about the professional development opportunities and the team culture?",
+          "D. Is the boss nice?",
+          "E. Can I work from home every day?"
+        ],
+        answer: 2
+      }
+    ];
+
+    // Initialize Element SDK
+    const elementHandler = {
+      defaultConfig: defaultConfig,
+      onConfigChange: async (newConfig) => {
+        config = { ...config, ...newConfig };
+        updateUI();
+      },
+      mapToCapabilities: (cfg) => ({
+        recolorables: [
+          {
+            get: () => cfg.primary_color || defaultConfig.primary_color,
+            set: (v) => { cfg.primary_color = v; window.elementSdk.setConfig({ primary_color: v }); }
+          },
+          {
+            get: () => cfg.secondary_color || defaultConfig.secondary_color,
+            set: (v) => { cfg.secondary_color = v; window.elementSdk.setConfig({ secondary_color: v }); }
+          },
+          {
+            get: () => cfg.accent_color || defaultConfig.accent_color,
+            set: (v) => { cfg.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); }
+          },
+          {
+            get: () => cfg.bg_color || defaultConfig.bg_color,
+            set: (v) => { cfg.bg_color = v; window.elementSdk.setConfig({ bg_color: v }); }
+          },
+          {
+            get: () => cfg.text_color || defaultConfig.text_color,
+            set: (v) => { cfg.text_color = v; window.elementSdk.setConfig({ text_color: v }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      }),
+      mapToEditPanelValues: (cfg) => new Map([
+        ['school_name', cfg.school_name || defaultConfig.school_name],
+        ['teacher_name', cfg.teacher_name || defaultConfig.teacher_name],
+        ['exam_title', cfg.exam_title || defaultConfig.exam_title]
+      ])
+    };
+
+    if (window.elementSdk) {
+      window.elementSdk.init(elementHandler);
+      config = window.elementSdk.config || defaultConfig;
+    }
+
+    function updateUI() {
+      const mainTitle = document.getElementById('main-title');
+      if (mainTitle) {
+        mainTitle.textContent = config.exam_title || defaultConfig.exam_title;
+      }
+    }
+
+    // Start exam function
+    function startExam() {
+      const name = document.getElementById('student-name').value.trim();
+      const studentClass = document.getElementById('student-class').value.trim();
+      const number = document.getElementById('student-number').value;
+      const schoolName = document.getElementById('school-name').value.trim();
+      const teacherName = document.getElementById('teacher-name').value.trim();
+
+      if (!name) {
+        showInlineMessage('student-name', 'Silakan masukkan nama lengkap Anda');
+        return;
+      }
+      if (!studentClass) {
+        showInlineMessage('student-class', 'Silakan masukkan kelas Anda');
+        return;
+      }
+      if (!number) {
+        showInlineMessage('student-number', 'Silakan masukkan nomor absen Anda');
+        return;
+      }
+      if (!schoolName) {
+        showInlineMessage('school-name', 'Silakan masukkan nama sekolah Anda');
+        return;
+      }
+      if (!teacherName) {
+        showInlineMessage('teacher-name', 'Silakan masukkan nama guru mata pelajaran');
+        return;
+      }
+
+      studentData = {
+        name: name,
+        class: studentClass,
+        number: number,
+        school: schoolName,
+        teacher: teacherName
+      };
+
+      examStartTime = new Date();
+      
+      document.getElementById('landing-page').classList.add('hidden');
+      document.getElementById('exam-page').classList.remove('hidden');
+      
+      document.getElementById('exam-student-name').textContent = studentData.name;
+      document.getElementById('exam-student-class').textContent = `${studentData.class} - No. ${studentData.number}`;
+      
+      initQuestionNav();
+      showQuestion(0);
+      startTimer();
+    }
+
+    function showInlineMessage(inputId, message) {
+      const input = document.getElementById(inputId);
+      const existingMsg = input.parentElement.querySelector('.error-message');
+      if (existingMsg) existingMsg.remove();
+      
+      const msgDiv = document.createElement('div');
+      msgDiv.className = 'error-message text-red-500 text-xs md:text-sm mt-1';
+      msgDiv.textContent = message;
+      input.parentElement.appendChild(msgDiv);
+      input.classList.add('border-red-500');
+      
+      setTimeout(() => {
+        msgDiv.remove();
+        input.classList.remove('border-red-500');
+      }, 3000);
+    }
+
+    function initQuestionNav() {
+      const nav = document.getElementById('question-nav');
+      nav.innerHTML = '';
+      
+      for (let i = 0; i < questions.length; i++) {
+        const btn = document.createElement('button');
+        btn.id = `nav-btn-${i}`;
+        btn.className = 'w-full aspect-square rounded-lg text-xs md:text-sm font-medium transition-all bg-slate-100 hover:bg-slate-200 text-slate-700';
+        btn.textContent = i + 1;
+        btn.onclick = () => showQuestion(i);
+        nav.appendChild(btn);
+      }
+    }
+
+    function showQuestion(index) {
+      stopSpeaking();
+      currentQuestion = index;
+      const q = questions[index];
+      const container = document.getElementById('question-container');
+      
+      let passageHTML = '';
+      if (q.passage) {
+        passageHTML = q.passage;
+      }
+      
+      let optionsHTML = q.options.map((opt, i) => {
+        let className = 'option-btn w-full text-left p-3 md:p-4 rounded-xl border-2 transition-all text-sm md:text-base ';
+        if (answers[index] === i) {
+          className += 'selected bg-blue-50 border-blue-500 text-blue-800';
+        } else {
+          className += 'bg-white border-slate-200 hover:border-blue-300 text-slate-700';
+        }
+        return `<button class="${className}" onclick="selectAnswer(${i})">${opt}</button>`;
+      }).join('');
+      
+      container.innerHTML = `
+        ${passageHTML}
+        <div class="mb-4 md:mb-6">
+          <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs md:text-sm font-medium mb-3">
+            Soal ${index + 1} dari 40
+          </span>
+          <h3 class="text-base md:text-lg font-semibold text-slate-800">${q.question}</h3>
+        </div>
+        <div class="space-y-2 md:space-y-3">
+          ${optionsHTML}
+        </div>
+      `;
+      
+      document.getElementById('current-question-num').textContent = index + 1;
+      updateNavButtons();
+      updateProgress();
+    }
+
+    function selectAnswer(optionIndex) {
+      answers[currentQuestion] = optionIndex;
+      showQuestion(currentQuestion);
+      updateAnsweredCount();
+    }
+
+    function updateNavButtons() {
+      for (let i = 0; i < questions.length; i++) {
+        const btn = document.getElementById(`nav-btn-${i}`);
+        if (i === currentQuestion) {
+          btn.className = 'w-full aspect-square rounded-lg text-xs md:text-sm font-medium transition-all bg-blue-600 text-white ring-2 ring-blue-300';
+        } else if (answers[i] !== undefined) {
+          btn.className = 'w-full aspect-square rounded-lg text-xs md:text-sm font-medium transition-all bg-green-500 text-white';
+        } else {
+          btn.className = 'w-full aspect-square rounded-lg text-xs md:text-sm font-medium transition-all bg-slate-100 hover:bg-slate-200 text-slate-700';
+        }
+      }
+      
+      document.getElementById('prev-btn').disabled = currentQuestion === 0;
+      document.getElementById('prev-btn').classList.toggle('opacity-50', currentQuestion === 0);
+    }
+
+    function updateProgress() {
+      const progress = ((currentQuestion + 1) / questions.length) * 100;
+      document.getElementById('progress-bar').style.width = `${progress}%`;
+    }
+
+    function updateAnsweredCount() {
+      const count = Object.keys(answers).length;
+      document.getElementById('answered-count').textContent = count;
+    }
+
+    function prevQuestion() {
+      if (currentQuestion > 0) {
+        showQuestion(currentQuestion - 1);
+      }
+    }
+
+    function nextQuestion() {
+      if (currentQuestion < questions.length - 1) {
+        showQuestion(currentQuestion + 1);
+      }
+    }
+
+    function startTimer() {
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        timeRemaining--;
+        updateTimerDisplay();
+        
+        if (timeRemaining <= 0) {
+          clearInterval(timerInterval);
+          submitExam();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const minutes = Math.floor(timeRemaining / 60);
+      const seconds = timeRemaining % 60;
+      const display = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+      document.getElementById('timer').textContent = display;
+      
+      if (timeRemaining <= 300) {
+        document.getElementById('timer').classList.add('text-red-600');
+      }
+    }
+
+    function confirmSubmit() {
+      const unanswered = questions.length - Object.keys(answers).length;
+      const warning = document.getElementById('unanswered-warning');
+      
+      if (unanswered > 0) {
+        warning.textContent = `⚠️ Masih ada ${unanswered} soal yang belum dijawab!`;
+      } else {
+        warning.textContent = '✅ Semua soal sudah dijawab.';
+      }
+      
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getEleme
